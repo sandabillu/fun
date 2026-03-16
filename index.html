@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Find Your Future Partner 🔮</title>
+<style>
+body{
+font-family: Arial, sans-serif;
+background: linear-gradient(120deg,#ff9a9e,#fad0c4);
+text-align:center;
+padding:50px;
+}
+
+.container{
+background:white;
+padding:30px;
+border-radius:10px;
+max-width:400px;
+margin:auto;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+input,select,button{
+width:90%;
+padding:10px;
+margin:10px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button{
+background:#ff5f7e;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+.result{
+margin-top:20px;
+font-size:20px;
+font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h2>🔮 Find Who's Your Future Partner</h2>
+
+<input id="name" placeholder="Enter your name">
+<input id="age" type="number" placeholder="Enter your age">
+
+<select id="gender">
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select>
+
+<button onclick="predict()">Predict My Partner</button>
+
+<div class="result" id="result"></div>
+</div>
+
+<script>
+function predict(){
+
+const messages = [
+"Your future partner will love pizza 🍕",
+"You will meet someone amazing while travelling ✈️",
+"Your partner will be rich and funny 😂",
+"Your soulmate might already know you 👀"
+];
+
+const random = messages[Math.floor(Math.random()*messages.length)];
+
+document.getElementById("result").innerHTML =
+random + "<br><br>😜 Just kidding! This is a random fun generator.";
+}
+</script>
+
+</body>
+</html>
